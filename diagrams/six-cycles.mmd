@@ -1,0 +1,86 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#2d3748', 'primaryTextColor': '#fff', 'primaryBorderColor': '#4a5568', 'lineColor': '#718096', 'secondaryColor': '#4a5568', 'tertiaryColor': '#1a202c'}}}%%
+flowchart TB
+    subgraph VIABLE["🔄 SIX CYCLES OF VIABLE SYSTEMS"]
+        direction TB
+        
+        subgraph TOTALITY["🔮 PLANE OF TOTALITY - Whole"]
+            direction LR
+            BEING["Being"]
+            IMAGE["Image"]
+            OBJECT_T["Object"]
+            
+            BEING <-->|"6️⃣ AUTOREFERENTIAL LOOP<br/>Self-reference"| IMAGE
+            IMAGE <--> OBJECT_T
+        end
+        
+        subgraph INFORMATION["💭 PLANE OF INFORMATION - Relations"]
+            direction LR
+            NETWORKS["Logical<br/>Networks"]
+            IN_NODE["In"]
+            OUT_NODE["Out"]
+            
+            IN_NODE <-->|"4️⃣ HOMEOSTATIC LOOPS<br/>Self-regulation"| OUT_NODE
+            IN_NODE --- NETWORKS
+            NETWORKS --- OUT_NODE
+        end
+        
+        subgraph ENERGY["⚡ PLANE OF ENERGY - Objects"]
+            direction LR
+            STRUCTURES["Physical<br/>Structures"]
+            X_POS["Position X"]
+            Y_POS["Position Y"]
+            P_PARAM["Parameter P"]
+            Q_PARAM["Parameter Q"]
+            
+            X_POS <-->|"2️⃣ MATTER RECYCLING<br/>Ecological cycles"| Y_POS
+            P_PARAM <-->|"1️⃣ MORPHOGENETIC LOOP<br/>Positive feedback"| Q_PARAM
+        end
+        
+        %% Heterogeneous cycles (between planes)
+        STRUCTURES -.->|"3️⃣ AUTOPOIETIC LOOP<br/>Machine ↔ Network"| NETWORKS
+        NETWORKS -.->|"5️⃣ AUTOGENETIC METALOOP<br/>Identity ↔ Production"| BEING
+    end
+    
+    %% External input
+    TIME["🌊 ENTROPIC DRIFT<br/>━━━━━━━━━━━━<br/>Flow of Time<br/>Global trend toward probable<br/>Internal and external dissipation"]
+    TIME ==>|"Only external arrow"| STRUCTURES
+    
+    subgraph LEGEND["📋 CYCLE CLASSIFICATION"]
+        direction LR
+        
+        subgraph HOMO["HOMOGENEOUS CYCLES<br/>Same nature terms"]
+            H1["1️⃣ Morphogenetic<br/>Physical ↔ Physical"]
+            H2["2️⃣ Matter Recycling<br/>Physical ↔ Physical"]
+            H4["4️⃣ Homeostatic<br/>Logical ↔ Logical"]
+            H6["6️⃣ Autoreferential<br/>Existential ↔ Existential"]
+        end
+        
+        subgraph HETERO["HETEROGENEOUS CYCLES<br/>Different nature terms"]
+            H3["3️⃣ Autopoietic<br/>Physical ↔ Logical"]
+            H5["5️⃣ Autogenetic<br/>Logical ↔ Existential"]
+        end
+    end
+    
+    %% Styling
+    style BEING fill:#553c9a,stroke:#6b46c1,color:#fff
+    style IMAGE fill:#44337a,stroke:#553c9a,color:#fff
+    style OBJECT_T fill:#322659,stroke:#44337a,color:#fff
+    
+    style NETWORKS fill:#2c5282,stroke:#3182ce,color:#fff
+    style IN_NODE fill:#2a4365,stroke:#2c5282,color:#fff
+    style OUT_NODE fill:#2a4365,stroke:#2c5282,color:#fff
+    
+    style STRUCTURES fill:#744210,stroke:#975a16,color:#fff
+    style X_POS fill:#9c4221,stroke:#c05621,color:#fff
+    style Y_POS fill:#9c4221,stroke:#c05621,color:#fff
+    style P_PARAM fill:#975a16,stroke:#b7791f,color:#fff
+    style Q_PARAM fill:#975a16,stroke:#b7791f,color:#fff
+    
+    style TIME fill:#1a202c,stroke:#2d3748,color:#718096
+    
+    style H1 fill:#22543d,stroke:#276749,color:#fff
+    style H2 fill:#22543d,stroke:#276749,color:#fff
+    style H4 fill:#22543d,stroke:#276749,color:#fff
+    style H6 fill:#22543d,stroke:#276749,color:#fff
+    style H3 fill:#285e61,stroke:#319795,color:#fff
+    style H5 fill:#285e61,stroke:#319795,color:#fff

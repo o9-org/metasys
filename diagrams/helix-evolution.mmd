@@ -1,0 +1,66 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#2d3748', 'primaryTextColor': '#fff', 'primaryBorderColor': '#4a5568', 'lineColor': '#718096', 'secondaryColor': '#4a5568', 'tertiaryColor': '#1a202c'}}}%%
+flowchart TB
+    subgraph HELIX["🧬 HELIX OF EVOLUTION - Three Planes of Reality"]
+        direction TB
+        
+        subgraph EXISTENTIAL["🔮 EXISTENTIAL PLANE - Totality/Whole"]
+            direction LR
+            E9[("9️⃣ SELF-REFERENCE<br/>━━━━━━━━━━━━<br/>Autonomy through<br/>self-referential loops")]
+            E10["🔟 REFERENTIAL DRIFT<br/>━━━━━━━━━━━━<br/>Intensification of self-reference<br/>Integration of differences<br/>→ IDENTISATION"]
+            E11{{"1️⃣1️⃣ AUTOGENESIS<br/>━━━━━━━━━━━━<br/>Entity producing its<br/>own rules of production<br/>FULL AUTONOMY"}}
+            
+            E9 -->|"Existential drift"| E10
+            E10 -->|"Self-creation"| E11
+        end
+        
+        subgraph LOGICAL["💭 LOGICAL PLANE - Information/Relations"]
+            direction LR
+            L5[("5️⃣ HOMEOSTASIS<br/>━━━━━━━━━━━━<br/>Stability through<br/>self-regulation")]
+            L6["6️⃣ INFORMATION DRIFT<br/>━━━━━━━━━━━━<br/>Diffusion of information<br/>Increase of differences<br/>→ COMPLEXIFICATION"]
+            L7["7️⃣ POSITIVE LOGIC CYCLES<br/>━━━━━━━━━━━━<br/>Producers of their<br/>supporting processes"]
+            L8{{"8️⃣ AUTOPOIESIS<br/>━━━━━━━━━━━━<br/>Self-producing organization<br/>Emergence of AUTOREFERENCE"}}
+            
+            L5 -->|"Information drift"| L6
+            L6 -->|"Autocatalysis"| L7
+            L7 -->|"Self-production"| L8
+        end
+        
+        subgraph PHYSICAL["⚡ PHYSICAL PLANE - Energy/Objects"]
+            direction LR
+            P1[("1️⃣ NON-ISOLATION<br/>━━━━━━━━━━━━<br/>Matter cycles<br/>Dissipative structure")]
+            P2["2️⃣ ENTROPIC DRIFT<br/>━━━━━━━━━━━━<br/>Energy dissipation<br/>Decrease of differences<br/>→ UNIFORMISATION"]
+            P3["3️⃣ FEEDBACK LOOPS<br/>━━━━━━━━━━━━<br/>Generators of<br/>differentiation"]
+            P4{{"4️⃣ MORPHOGENESIS<br/>━━━━━━━━━━━━<br/>Creation of space-time forms<br/>Integration & Differentiation"}}
+            
+            P1 -->|"Entropic drift"| P2
+            P2 -->|"Fluctuations"| P3
+            P3 -->|"Positive feedback"| P4
+        end
+    end
+    
+    %% Inter-plane transitions
+    P4 ==>|"Plane Transition<br/>Physical → Logical"| L5
+    L8 ==>|"Plane Transition<br/>Logical → Existential"| E9
+    
+    %% External input
+    ENTROPY["🌊 ENTROPIC DRIFT<br/>Flow of Cosmic Time"]
+    ENTROPY -.->|"Only external input"| P1
+    
+    %% Styling - Physical plane (warm colors)
+    style P1 fill:#744210,stroke:#975a16,color:#fff
+    style P2 fill:#9c4221,stroke:#c05621,color:#fff
+    style P3 fill:#975a16,stroke:#b7791f,color:#fff
+    style P4 fill:#22543d,stroke:#276749,color:#fff
+    
+    %% Styling - Logical plane (cool colors)
+    style L5 fill:#2c5282,stroke:#3182ce,color:#fff
+    style L6 fill:#2b6cb0,stroke:#4299e1,color:#fff
+    style L7 fill:#2a4365,stroke:#2c5282,color:#fff
+    style L8 fill:#285e61,stroke:#319795,color:#fff
+    
+    %% Styling - Existential plane (purple colors)
+    style E9 fill:#553c9a,stroke:#6b46c1,color:#fff
+    style E10 fill:#44337a,stroke:#553c9a,color:#fff
+    style E11 fill:#322659,stroke:#44337a,color:#fff
+    
+    style ENTROPY fill:#1a202c,stroke:#2d3748,color:#718096

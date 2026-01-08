@@ -1,0 +1,130 @@
+# GraphQL FULL Introspection Query
+# Extended version with maximum depth for complete schema extraction
+# Suitable for generating complete type definitions and documentation
+
+query FullIntrospectionQuery {
+  __schema {
+    description
+    queryType { 
+      name 
+      description
+    }
+    mutationType { 
+      name 
+      description
+    }
+    subscriptionType { 
+      name 
+      description
+    }
+    types {
+      ...CompleteType
+    }
+    directives {
+      name
+      description
+      locations
+      isRepeatable
+      args(includeDeprecated: true) {
+        ...CompleteInputValue
+      }
+    }
+  }
+}
+
+fragment CompleteType on __Type {
+  kind
+  name
+  description
+  specifiedByURL
+  fields(includeDeprecated: true) {
+    name
+    description
+    args(includeDeprecated: true) {
+      ...CompleteInputValue
+    }
+    type {
+      ...DeepTypeRef
+    }
+    isDeprecated
+    deprecationReason
+  }
+  inputFields(includeDeprecated: true) {
+    ...CompleteInputValue
+  }
+  interfaces {
+    ...DeepTypeRef
+  }
+  enumValues(includeDeprecated: true) {
+    name
+    description
+    isDeprecated
+    deprecationReason
+  }
+  possibleTypes {
+    ...DeepTypeRef
+  }
+}
+
+fragment CompleteInputValue on __InputValue {
+  name
+  description
+  type {
+    ...DeepTypeRef
+  }
+  defaultValue
+  isDeprecated
+  deprecationReason
+}
+
+# Deep type reference with maximum nesting for complex types
+fragment DeepTypeRef on __Type {
+  kind
+  name
+  description
+  ofType {
+    kind
+    name
+    description
+    ofType {
+      kind
+      name
+      description
+      ofType {
+        kind
+        name
+        description
+        ofType {
+          kind
+          name
+          description
+          ofType {
+            kind
+            name
+            description
+            ofType {
+              kind
+              name
+              description
+              ofType {
+                kind
+                name
+                description
+                ofType {
+                  kind
+                  name
+                  description
+                  ofType {
+                    kind
+                    name
+                    description
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

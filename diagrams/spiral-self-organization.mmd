@@ -1,0 +1,65 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#2d3748', 'primaryTextColor': '#fff', 'primaryBorderColor': '#4a5568', 'lineColor': '#718096', 'secondaryColor': '#4a5568', 'tertiaryColor': '#1a202c'}}}%%
+flowchart TB
+    subgraph SPIRAL["🌀 SPIRAL OF SELF-ORGANIZATION"]
+        direction TB
+        
+        subgraph STABILITY_ZONE["STABILITY ZONE"]
+            S1[("1️⃣ STABILITY<br/>at Level N")]
+            S9[("9️⃣ NEW STABILITY<br/>at Level N+1")]
+        end
+        
+        subgraph DRIFT_ZONE["TROPIC DRIFT ZONE"]
+            S2["2️⃣ TROPIC DRIFT<br/>━━━━━━━━━━━━<br/>Physical: Entropic Drift<br/>Complex: Actualization"]
+            S3["3️⃣ TENSIONS<br/>━━━━━━━━━━━━<br/>Force, Pressure, Gradient<br/>Need, Stress, Drive, Threat"]
+        end
+        
+        subgraph CRITICAL_ZONE["CRITICAL ZONE"]
+            S4["4️⃣ INSTABILITY<br/>━━━━━━━━━━━━<br/>Non-linear Conditions<br/>State of Instability"]
+            S5["5️⃣ FLUCTUATIONS<br/>━━━━━━━━━━━━<br/>ALEA<br/>Internal or External Noise"]
+        end
+        
+        subgraph BIFURCATION_ZONE["BIFURCATION ZONE"]
+            S6{{"6️⃣ BIFURCATION<br/>━━━━━━━━━━━━<br/>Amplification<br/>Causality Break"}}
+        end
+        
+        subgraph OUTCOMES["THREE POSSIBLE OUTCOMES"]
+            S7a["7a DESTRUCTURATION<br/>━━━━━━━━━━━━<br/>Regression<br/>Extinction"]
+            S7b["7b TYPE 1 CHANGE<br/>━━━━━━━━━━━━<br/>More of the Same<br/>Return to N"]
+            S7c["7c TYPE 2 CHANGE<br/>━━━━━━━━━━━━<br/>Metamorphosis<br/>Morphogenesis"]
+        end
+        
+        subgraph EVOLUTION_ZONE["EVOLUTION ZONE"]
+            S8["8️⃣ SELECTION<br/>━━━━━━━━━━━━<br/>Multiple Turns<br/>→ Complexity"]
+        end
+    end
+    
+    %% Main flow
+    S1 -->|"Spontaneous drift begins"| S2
+    S2 -->|"Gradients form"| S3
+    S3 -->|"Non-linear conditions"| S4
+    S4 -->|"Random events"| S5
+    S5 -->|"Amplification"| S6
+    
+    %% Bifurcation branches
+    S6 -->|"Collapse"| S7a
+    S6 -->|"Damping"| S7b
+    S6 -->|"Positive feedback"| S7c
+    
+    %% Outcomes
+    S7b -->|"Return to previous state"| S1
+    S7c -->|"Auto-organization"| S8
+    S8 -->|"New stable state"| S9
+    S9 -->|"New cycle begins"| S2
+    
+    %% Styling
+    style S1 fill:#22543d,stroke:#276749,color:#fff
+    style S9 fill:#22543d,stroke:#276749,color:#fff
+    style S2 fill:#744210,stroke:#975a16,color:#fff
+    style S3 fill:#744210,stroke:#975a16,color:#fff
+    style S4 fill:#742a2a,stroke:#9b2c2c,color:#fff
+    style S5 fill:#742a2a,stroke:#9b2c2c,color:#fff
+    style S6 fill:#553c9a,stroke:#6b46c1,color:#fff
+    style S7a fill:#1a202c,stroke:#2d3748,color:#fff
+    style S7b fill:#2c5282,stroke:#3182ce,color:#fff
+    style S7c fill:#285e61,stroke:#319795,color:#fff
+    style S8 fill:#2f855a,stroke:#38a169,color:#fff
